@@ -1,0 +1,47 @@
+# Video files in input directory
+input/*
+!input/.gitkeep
+
+# Generated GIF files in output directory
+output/*
+!output/.gitkeep
+
+# Temporary files directory
+temp/
+*.tmp
+
+# System files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor temporary files
+*~
+*.swp
+*.swo
+*.swn
+.*.swp
+.*.swo
+.*.swn
+
+# Log files
+*.log
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# IDE and editor folders
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+Desktop.ini
+$RECYCLE.BIN/
